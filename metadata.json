@@ -1,0 +1,6 @@
+{
+  "name": "QuizPulse",
+  "description": "QuizPulse knowledge hub with live news and essays, 500+ word Wikipedia study notes, hard-mode daily 10-question quiz, 100+ topic trivia, games, 2026 memoriam, cinema, music, and literature.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
